@@ -1,0 +1,14 @@
+# Face Detection & Recognition — Syntecxhub Week 3, Project 1
+# Install with:  pip install -r requirements.txt
+
+# OpenCV with the "contrib" modules (needed for cv2.face.LBPHFaceRecognizer,
+# the recognizer used by this project) + Haar cascade face detection.
+opencv-contrib-python-headless>=4.8.0
+
+# Numerical arrays (used for image handling and training labels).
+numpy>=1.26.0
+
+# NOTE: the task also mentions the `face_recognition` library (dlib).
+# It was tried first, but dlib does not build on this machine
+# (see README.md "Why LBPH instead of face_recognition"), so this project
+# uses OpenCV's built-in LBPH recognizer instead — no extra install needed.
