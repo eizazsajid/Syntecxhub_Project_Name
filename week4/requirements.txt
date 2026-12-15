@@ -1,0 +1,6 @@
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+gTTS>=2.5
+# PyAudio is needed only for microphone input (voice mode).
+# The assistant runs in text mode without it.
+# PyAudio>=0.2.14
