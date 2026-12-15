@@ -1,0 +1,30 @@
+============================================================
+  PERSONAL VOICE ASSISTANT — Syntecxhub Week 4 (Project 1)
+============================================================
+Input mode : text (type your commands)
+Voice out  : print
+Type 'help' for sample commands, 'exit' to stop.
+
+Assistant: Hello! I am your personal voice assistant. How can I help you?
+
+You (type a command): Assistant: Hello! How can I help you today?
+
+You (type a command): Assistant: The current time is 11:43 AM.
+
+You (type a command): Assistant: Today is Tuesday, 15 December 2026.
+
+You (type a command): Assistant: Why did the computer catch a cold? It left its Windows open!
+
+You (type a command): Assistant: I could not open the browser, but here is the search link: https://www.google.com/search?q=python+tutorials
+
+You (type a command): Assistant: I could not open the browser. Here is the link: https://www.youtube.com
+
+You (type a command): Assistant: Sorry, I don't understand 'blah blah nonsense'. Type 'help' to see what I can do.
+
+You (type a command): Assistant: I did not catch that. Please say or type a command.
+
+You (type a command): Assistant: I am your Personal Voice Assistant, built by Eizaz Sajid for the Syntecxhub AI internship.
+
+You (type a command): Assistant: Here are some things you can ask me: 'what is the time', 'what is the date', 'search for Python tutorials', 'open youtube', 'open calculator', 'tell me a joke', 'who are you', or 'exit' to stop.
+
+You (type a command): Assistant: Goodbye! Have a great day.
